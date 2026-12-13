@@ -22,4 +22,236 @@
       <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
     </Images>
   </Ad>
+  <Ad>
+    <Id>autotask-excel-msk-001</Id>
+    <Title>Удаление дублей из Excel и прайсов</Title>
+    <Description>Если в прайсах повторяются товары или записи, помогу убрать дубли по согласованным столбцам. Исходные данные сохраняются в исходном файле, результат предоставляется отдельным XLSX. Работаю дистанционно с заказчиками из Москвы. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Москва</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-spb-001</Id>
+    <Title>Объединение таблиц Excel и CSV</Title>
+    <Description>Соберу несколько таблиц с сопоставимыми столбцами в один файл XLSX. Подходит для списков товаров, выгрузок и отчётов. Работаю дистанционно с заказчиками из Санкт-Петербурга. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Санкт-Петербург</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-kzn-001</Id>
+    <Title>Очистка прайсов поставщиков в Excel</Title>
+    <Description>Приведу прайс в порядок: очищу заголовки и удалю повторяющиеся строки по выбранным критериям. Результат — отдельный XLSX. Работаю дистанционно с заказчиками из Казани. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Республика Татарстан, Казань</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-nn-001</Id>
+    <Title>Сведение нескольких Excel-файлов в один</Title>
+    <Description>Объединю XLS, XLSX или CSV с сопоставимыми колонками в общий XLSX. Подойдёт для сводных списков и регулярных выгрузок. Работаю дистанционно с заказчиками из Нижнего Новгорода. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Нижегородская область, Нижний Новгород</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-smr-001</Id>
+    <Title>Удаление повторяющихся строк в таблицах</Title>
+    <Description>Помогу очистить товарные списки и прайсы от повторяющихся записей. Согласуем столбцы для поиска дублей и какие данные необходимо оставить. Работаю дистанционно с заказчиками из Самары. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Самарская область, Самара</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-ekb-001</Id>
+    <Title>Объединение прайсов и выгрузок Excel</Title>
+    <Description>Сведу несколько прайсов с одинаковой или сопоставимой структурой в отдельный XLSX. Уточним состав столбцов и порядок обработки. Работаю дистанционно с заказчиками из Екатеринбурга. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Свердловская область, Екатеринбург</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-nsk-001</Id>
+    <Title>Очистка Excel-таблиц от дублей</Title>
+    <Description>Удалю одинаковые строки по согласованным критериям, очищу заголовки и подготовлю отдельный файл XLSX. Исходник останется без изменений. Работаю дистанционно с заказчиками из Новосибирска. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Новосибирская область, Новосибирск</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-ufa-001</Id>
+    <Title>Объединение списков товаров в Excel</Title>
+    <Description>Соберу несколько списков товаров в одну таблицу XLSX, если их столбцы сопоставимы. Удобно для работы с выгрузками и прайсами. Работаю дистанционно с заказчиками из Уфы. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Республика Башкортостан, Уфа</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-rnd-001</Id>
+    <Title>Обработка и очистка товарных прайсов</Title>
+    <Description>Помогу привести товарный прайс в порядок: удалю повторы по согласованным столбцам и очищу заголовки. Готовый результат передам отдельным XLSX. Работаю дистанционно с заказчиками из Ростова-на-Дону. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Ростовская область, Ростов-на-Дону</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-krr-001</Id>
+    <Title>Сбор нескольких CSV и Excel в один файл</Title>
+    <Description>Объединю файлы CSV, XLS или XLSX с сопоставимыми столбцами. Подготовлю отдельный XLSX для дальнейшей работы. Работаю дистанционно с заказчиками из Краснодара. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Краснодарский край, Краснодар</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>autotask-excel-pnz-001</Id>
+    <Title>Обработка таблиц и прайсов Excel</Title>
+    <Description>Удалю повторы или объединю таблицы с сопоставимыми столбцами, в зависимости от вашей задачи. Результат — отдельный файл XLSX. Работаю дистанционно с заказчиками из Пензы. Стоимость стандартной задачи — от 1000 рублей. Сложные формулы и макросы не входят. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Пензенская область, Пенза</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
 </Ads>
