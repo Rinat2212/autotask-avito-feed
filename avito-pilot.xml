@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>autotask-excel-001</Id>
+    <Title>Обработка Excel, таблиц и прайсов</Title>
+    <Description>Поможем привести таблицы Excel и прайсы поставщиков в порядок. Удаляем одинаковые строки, объединяем CSV, XLS и XLSX с сопоставимыми столбцами, очищаем заголовки. Результат — отдельный файл XLSX. Уточняем, какие строки считать дублями и какие данные сохранить. Сложные формулы и макросы в базовую услугу не входят. Стоимость стандартной задачи — от 1000 рублей. Работаем дистанционно. Напишите в чат Авито: сколько файлов, какой объём и какой результат нужен. Стоимость и сроки согласуем до выполнения.</Description>
+    <Price>1000</Price>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Тексты, переводы</ServiceSubspecies>
+    <Address>Республика Мордовия, Саранск</Address>
+    <Place>Удалённо</Place>
+    <WorkWithContract>Нет</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <Images>
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-dedup-v1.png" />
+      <Image url="https://autopilot.motoriststudio.ru/autotask/avito-assets/demo-merge-v1.png" />
+    </Images>
+  </Ad>
+</Ads>
